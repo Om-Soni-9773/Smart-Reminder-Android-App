@@ -13,7 +13,6 @@ It provides a simple and intuitive interface with a notification system that ale
 - **Add Reminders:** Create reminders with titles, descriptions, dates, and times.
 - **Schedule Notifications:** Receive notifications for scheduled reminders.
 - **Priority Management:** Categorize reminders into High, Medium, and Low priorities.
-- **Repeat Options:** Includes None, Daily, Weekly, and Custom repeat options in the reminder interface.
 - **Edit Reminders:** Update existing reminder details.
 - **Delete Reminders:** Remove reminders using swipe gestures.
 - **Search Reminders:** Quickly find reminders by searching their titles.
